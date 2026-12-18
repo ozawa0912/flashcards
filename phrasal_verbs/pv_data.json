@@ -52,7 +52,8 @@
         "sent_ja": "audio/001_sent_ja.mp3",
         "pv_en": "audio/001_pv_en.mp3",
         "pv_ja": "audio/001_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Your purchases <span class=\"pv-hit\">add</span> <span class=\"pv-hit\">up to</span> $24."
     },
     {
       "id": "002",
@@ -71,7 +72,8 @@
         "sent_ja": "audio/002_sent_ja.mp3",
         "pv_en": "audio/002_pv_en.mp3",
         "pv_ja": "audio/002_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I <span class=\"pv-hit\">asked</span> <span class=\"pv-hit\">around</span> but nobody has seen my wallet."
     },
     {
       "id": "003",
@@ -90,7 +92,8 @@
         "sent_ja": "audio/003_sent_ja.mp3",
         "pv_en": "audio/003_pv_en.mp3",
         "pv_ja": "audio/003_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Brian <span class=\"pv-hit\">asked</span> Judy <span class=\"pv-hit\">out</span> to dinner."
     },
     {
       "id": "004",
@@ -109,7 +112,8 @@
         "sent_ja": "audio/004_sent_ja.mp3",
         "pv_en": "audio/004_pv_en.mp3",
         "pv_ja": "audio/004_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "You'll have to <span class=\"pv-hit\">back</span> <span class=\"pv-hit\">up</span> your car so that I can get out."
     },
     {
       "id": "005",
@@ -128,7 +132,8 @@
         "sent_ja": "audio/005_sent_ja.mp3",
         "pv_en": "audio/005_pv_en.mp3",
         "pv_ja": "audio/005_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "My wife <span class=\"pv-hit\">backed</span> me <span class=\"pv-hit\">up</span> over my decision to quit my job."
     },
     {
       "id": "006",
@@ -147,7 +152,8 @@
         "sent_ja": "audio/006_sent_ja.mp3",
         "pv_en": "audio/006_pv_en.mp3",
         "pv_ja": "audio/006_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "The racing car <span class=\"pv-hit\">blew</span> <span class=\"pv-hit\">up</span> after it crashed into the fence."
     },
     {
       "id": "007",
@@ -166,7 +172,8 @@
         "sent_ja": "audio/007_sent_ja.mp3",
         "pv_en": "audio/007_pv_en.mp3",
         "pv_ja": "audio/007_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "We have to <span class=\"pv-hit\">blow</span> 50 balloons <span class=\"pv-hit\">up</span> for the party."
     },
     {
       "id": "008",
@@ -185,7 +192,8 @@
         "sent_ja": "audio/008_sent_ja.mp3",
         "pv_en": "audio/008_pv_en.mp3",
         "pv_ja": "audio/008_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Our car <span class=\"pv-hit\">broke</span> <span class=\"pv-hit\">down</span> at the side of the highway in the snowstorm."
     },
     {
       "id": "009",
@@ -204,7 +212,8 @@
         "sent_ja": "audio/009_sent_ja.mp3",
         "pv_en": "audio/009_pv_en.mp3",
         "pv_ja": "audio/009_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "The woman <span class=\"pv-hit\">broke</span> <span class=\"pv-hit\">down</span> when the police told her that her son had died."
     },
     {
       "id": "010",
@@ -223,7 +232,8 @@
         "sent_ja": "audio/010_sent_ja.mp3",
         "pv_en": "audio/010_pv_en.mp3",
         "pv_ja": "audio/010_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Our teacher <span class=\"pv-hit\">broke</span> the final project <span class=\"pv-hit\">down</span> into three separate parts."
     },
     {
       "id": "011",
@@ -242,7 +252,8 @@
         "sent_ja": "audio/011_sent_ja.mp3",
         "pv_en": "audio/011_pv_en.mp3",
         "pv_ja": "audio/011_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Somebody <span class=\"pv-hit\">broke</span> <span class=\"pv-hit\">in</span> last night and stole our stereo."
     },
     {
       "id": "012",
@@ -261,7 +272,8 @@
         "sent_ja": "audio/012_sent_ja.mp3",
         "pv_en": "audio/012_pv_en.mp3",
         "pv_ja": "audio/012_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "The firemen had to <span class=\"pv-hit\">break</span> <span class=\"pv-hit\">into</span> the room to rescue the children."
     },
     {
       "id": "013",
@@ -280,7 +292,8 @@
         "sent_ja": "audio/013_sent_ja.mp3",
         "pv_en": "audio/013_pv_en.mp3",
         "pv_ja": "audio/013_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I need to <span class=\"pv-hit\">break</span> these shoes <span class=\"pv-hit\">in</span> before we run next week."
     },
     {
       "id": "014",
@@ -299,7 +312,8 @@
         "sent_ja": "audio/014_sent_ja.mp3",
         "pv_en": "audio/014_pv_en.mp3",
         "pv_ja": "audio/014_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "The TV station <span class=\"pv-hit\">broke</span> <span class=\"pv-hit\">in</span> to report the news of the president's death."
     },
     {
       "id": "015",
@@ -318,7 +332,8 @@
         "sent_ja": "audio/015_sent_ja.mp3",
         "pv_en": "audio/015_pv_en.mp3",
         "pv_ja": "audio/015_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "My boyfriend and I <span class=\"pv-hit\">broke</span> <span class=\"pv-hit\">up</span> before I moved to America."
     },
     {
       "id": "016",
@@ -337,7 +352,8 @@
         "sent_ja": "audio/016_sent_ja.mp3",
         "pv_en": "audio/016_pv_en.mp3",
         "pv_ja": "audio/016_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "The kids just <span class=\"pv-hit\">broke</span> <span class=\"pv-hit\">up</span> as soon as the clown started talking."
     },
     {
       "id": "017",
@@ -356,7 +372,8 @@
         "sent_ja": "audio/017_sent_ja.mp3",
         "pv_en": "audio/017_pv_en.mp3",
         "pv_ja": "audio/017_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "The prisoners <span class=\"pv-hit\">broke</span> <span class=\"pv-hit\">out</span> of jail when the guards weren't looking."
     },
     {
       "id": "018",
@@ -375,7 +392,8 @@
         "sent_ja": "audio/018_sent_ja.mp3",
         "pv_en": "audio/018_pv_en.mp3",
         "pv_ja": "audio/018_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I <span class=\"pv-hit\">broke</span> <span class=\"pv-hit\">out in</span> a rash after our camping trip."
     },
     {
       "id": "019",
@@ -394,7 +412,8 @@
         "sent_ja": "audio/019_sent_ja.mp3",
         "pv_en": "audio/019_pv_en.mp3",
         "pv_ja": "audio/019_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "This sad music is <span class=\"pv-hit\">bringing</span> me <span class=\"pv-hit\">down</span>."
     },
     {
       "id": "020",
@@ -413,7 +432,8 @@
         "sent_ja": "audio/020_sent_ja.mp3",
         "pv_en": "audio/020_pv_en.mp3",
         "pv_ja": "audio/020_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "My grandparents <span class=\"pv-hit\">brought</span> me <span class=\"pv-hit\">up</span> after my parents died."
     },
     {
       "id": "021",
@@ -432,7 +452,8 @@
         "sent_ja": "audio/021_sent_ja.mp3",
         "pv_en": "audio/021_pv_en.mp3",
         "pv_ja": "audio/021_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "My mother walks out of the room when my father <span class=\"pv-hit\">brings</span> <span class=\"pv-hit\">up</span> sports."
     },
     {
       "id": "022",
@@ -451,7 +472,8 @@
         "sent_ja": "audio/022_sent_ja.mp3",
         "pv_en": "audio/022_pv_en.mp3",
         "pv_ja": "audio/022_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "He drank so much that he <span class=\"pv-hit\">brought</span> his dinner <span class=\"pv-hit\">up</span> in the toilet."
     },
     {
       "id": "023",
@@ -470,7 +492,8 @@
         "sent_ja": "audio/023_sent_ja.mp3",
         "pv_en": "audio/023_pv_en.mp3",
         "pv_ja": "audio/023_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "We <span class=\"pv-hit\">called</span> <span class=\"pv-hit\">around</span> but we weren't able to find the car part we needed."
     },
     {
       "id": "024",
@@ -489,7 +512,8 @@
         "sent_ja": "audio/024_sent_ja.mp3",
         "pv_en": "audio/024_pv_en.mp3",
         "pv_ja": "audio/024_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I <span class=\"pv-hit\">called</span> the company <span class=\"pv-hit\">back</span> but the offices were closed for the weekend."
     },
     {
       "id": "025",
@@ -508,7 +532,8 @@
         "sent_ja": "audio/025_sent_ja.mp3",
         "pv_en": "audio/025_pv_en.mp3",
         "pv_ja": "audio/025_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Jason <span class=\"pv-hit\">called</span> the wedding <span class=\"pv-hit\">off</span> because he wasn't in love with his fiancé."
     },
     {
       "id": "026",
@@ -527,7 +552,8 @@
         "sent_ja": "audio/026_sent_ja.mp3",
         "pv_en": "audio/026_pv_en.mp3",
         "pv_ja": "audio/026_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "The professor <span class=\"pv-hit\">called</span> <span class=\"pv-hit\">on</span> me for question 1."
     },
     {
       "id": "027",
@@ -546,7 +572,8 @@
         "sent_ja": "audio/027_sent_ja.mp3",
         "pv_en": "audio/027_pv_en.mp3",
         "pv_ja": "audio/027_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "We <span class=\"pv-hit\">called</span> <span class=\"pv-hit\">on</span> you last night but you weren't home."
     },
     {
       "id": "028",
@@ -565,7 +592,8 @@
         "sent_ja": "audio/028_sent_ja.mp3",
         "pv_en": "audio/028_pv_en.mp3",
         "pv_ja": "audio/028_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Give me your phone number and I will <span class=\"pv-hit\">call</span> you <span class=\"pv-hit\">up</span> when we are in town."
     },
     {
       "id": "029",
@@ -584,7 +612,8 @@
         "sent_ja": "audio/029_sent_ja.mp3",
         "pv_en": "audio/029_pv_en.mp3",
         "pv_ja": "audio/029_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "You are still mad. You need to <span class=\"pv-hit\">calm</span> <span class=\"pv-hit\">down</span> before you drive the car."
     },
     {
       "id": "030",
@@ -603,7 +632,8 @@
         "sent_ja": "audio/030_sent_ja.mp3",
         "pv_en": "audio/030_pv_en.mp3",
         "pv_ja": "audio/030_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I don't <span class=\"pv-hit\">care</span> <span class=\"pv-hit\">for</span> his behaviour."
     },
     {
       "id": "031",
@@ -622,7 +652,8 @@
         "sent_ja": "audio/031_sent_ja.mp3",
         "pv_en": "audio/031_pv_en.mp3",
         "pv_ja": "audio/031_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "You'll have to run faster than that if you want to <span class=\"pv-hit\">catch</span> <span class=\"pv-hit\">up</span> with Marty."
     },
     {
       "id": "032",
@@ -641,7 +672,8 @@
         "sent_ja": "audio/032_sent_ja.mp3",
         "pv_en": "audio/032_pv_en.mp3",
         "pv_ja": "audio/032_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "We will get the hotel keys when we <span class=\"pv-hit\">check</span> <span class=\"pv-hit\">in</span>."
     },
     {
       "id": "033",
@@ -660,7 +692,8 @@
         "sent_ja": "audio/033_sent_ja.mp3",
         "pv_en": "audio/033_pv_en.mp3",
         "pv_ja": "audio/033_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "You have to <span class=\"pv-hit\">check</span> <span class=\"pv-hit\">out</span> of the hotel before 11:00 AM."
     },
     {
       "id": "034",
@@ -679,7 +712,8 @@
         "sent_ja": "audio/034_sent_ja.mp3",
         "pv_en": "audio/034_pv_en.mp3",
         "pv_ja": "audio/034_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "The company <span class=\"pv-hit\">checks</span> <span class=\"pv-hit\">out</span> all new employees."
     },
     {
       "id": "035",
@@ -698,7 +732,8 @@
         "sent_ja": "audio/035_sent_ja.mp3",
         "pv_en": "audio/035_pv_en.mp3",
         "pv_ja": "audio/035_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "<span class=\"pv-hit\">Check</span> <span class=\"pv-hit\">out</span> the crazy hair on that guy!"
     },
     {
       "id": "036",
@@ -717,7 +752,8 @@
         "sent_ja": "audio/036_sent_ja.mp3",
         "pv_en": "audio/036_pv_en.mp3",
         "pv_ja": "audio/036_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "She <span class=\"pv-hit\">cheered</span> <span class=\"pv-hit\">up</span> when she heard the good news."
     },
     {
       "id": "037",
@@ -736,7 +772,8 @@
         "sent_ja": "audio/037_sent_ja.mp3",
         "pv_en": "audio/037_pv_en.mp3",
         "pv_ja": "audio/037_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I brought you some flowers to <span class=\"pv-hit\">cheer</span> you <span class=\"pv-hit\">up</span>."
     },
     {
       "id": "038",
@@ -755,7 +792,8 @@
         "sent_ja": "audio/038_sent_ja.mp3",
         "pv_en": "audio/038_pv_en.mp3",
         "pv_ja": "audio/038_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "If everyone <span class=\"pv-hit\">chips</span> <span class=\"pv-hit\">in</span> we can get the kitchen painted by noon."
     },
     {
       "id": "039",
@@ -774,7 +812,8 @@
         "sent_ja": "audio/039_sent_ja.mp3",
         "pv_en": "audio/039_pv_en.mp3",
         "pv_ja": "audio/039_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Please <span class=\"pv-hit\">clean</span> <span class=\"pv-hit\">up</span> your bedroom before you go outside."
     },
     {
       "id": "040",
@@ -793,7 +832,8 @@
         "sent_ja": "audio/040_sent_ja.mp3",
         "pv_en": "audio/040_pv_en.mp3",
         "pv_ja": "audio/040_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I <span class=\"pv-hit\">came</span> <span class=\"pv-hit\">across</span> these old photos when I was tidying the closet."
     },
     {
       "id": "041",
@@ -812,7 +852,8 @@
         "sent_ja": "audio/041_sent_ja.mp3",
         "pv_en": "audio/041_pv_en.mp3",
         "pv_ja": "audio/041_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "The top and bottom <span class=\"pv-hit\">come</span> <span class=\"pv-hit\">apart</span> if you pull hard enough."
     },
     {
       "id": "042",
@@ -831,7 +872,8 @@
         "sent_ja": "audio/042_sent_ja.mp3",
         "pv_en": "audio/042_pv_en.mp3",
         "pv_ja": "audio/042_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "My nephew <span class=\"pv-hit\">came</span> <span class=\"pv-hit\">down with</span> chicken pox this weekend."
     },
     {
       "id": "043",
@@ -850,7 +892,8 @@
         "sent_ja": "audio/043_sent_ja.mp3",
         "pv_en": "audio/043_pv_en.mp3",
         "pv_ja": "audio/043_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "The woman <span class=\"pv-hit\">came</span> <span class=\"pv-hit\">forward</span> with her husband's finger prints."
     },
     {
       "id": "044",
@@ -869,7 +912,8 @@
         "sent_ja": "audio/044_sent_ja.mp3",
         "pv_en": "audio/044_pv_en.mp3",
         "pv_ja": "audio/044_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "The art of origami <span class=\"pv-hit\">comes</span> <span class=\"pv-hit\">from</span> Asia."
     },
     {
       "id": "045",
@@ -888,7 +932,8 @@
         "sent_ja": "audio/045_sent_ja.mp3",
         "pv_en": "audio/045_pv_en.mp3",
         "pv_ja": "audio/045_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I am <span class=\"pv-hit\">counting</span> <span class=\"pv-hit\">on</span> you to make dinner while I am out."
     },
     {
       "id": "046",
@@ -907,7 +952,8 @@
         "sent_ja": "audio/046_sent_ja.mp3",
         "pv_en": "audio/046_pv_en.mp3",
         "pv_ja": "audio/046_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Please <span class=\"pv-hit\">cross</span> <span class=\"pv-hit\">out</span> your old address and write your new one."
     },
     {
       "id": "047",
@@ -926,7 +972,8 @@
         "sent_ja": "audio/047_sent_ja.mp3",
         "pv_en": "audio/047_pv_en.mp3",
         "pv_ja": "audio/047_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "My doctor wants me to <span class=\"pv-hit\">cut</span> <span class=\"pv-hit\">back on</span> sweets and fatty foods."
     },
     {
       "id": "048",
@@ -945,7 +992,8 @@
         "sent_ja": "audio/048_sent_ja.mp3",
         "pv_en": "audio/048_pv_en.mp3",
         "pv_ja": "audio/048_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "We had to <span class=\"pv-hit\">cut</span> the old tree in our yard <span class=\"pv-hit\">down</span> after the storm."
     },
     {
       "id": "049",
@@ -964,7 +1012,8 @@
         "sent_ja": "audio/049_sent_ja.mp3",
         "pv_en": "audio/049_pv_en.mp3",
         "pv_ja": "audio/049_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Your father <span class=\"pv-hit\">cut</span> <span class=\"pv-hit\">in</span> while I was dancing with your uncle."
     },
     {
       "id": "050",
@@ -983,7 +1032,8 @@
         "sent_ja": "audio/050_sent_ja.mp3",
         "pv_en": "audio/050_pv_en.mp3",
         "pv_ja": "audio/050_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "The bus driver got angry when that car <span class=\"pv-hit\">cut</span> <span class=\"pv-hit\">in</span>."
     },
     {
       "id": "051",
@@ -1002,7 +1052,8 @@
         "sent_ja": "audio/051_sent_ja.mp3",
         "pv_en": "audio/051_pv_en.mp3",
         "pv_ja": "audio/051_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "The air conditioner <span class=\"pv-hit\">cuts</span> <span class=\"pv-hit\">in</span> when the temperature gets to 22°C."
     },
     {
       "id": "052",
@@ -1021,7 +1072,8 @@
         "sent_ja": "audio/052_sent_ja.mp3",
         "pv_en": "audio/052_pv_en.mp3",
         "pv_ja": "audio/052_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "The doctors <span class=\"pv-hit\">cut</span> <span class=\"pv-hit\">off</span> his leg because it was severely injured."
     },
     {
       "id": "053",
@@ -1040,7 +1092,8 @@
         "sent_ja": "audio/053_sent_ja.mp3",
         "pv_en": "audio/053_pv_en.mp3",
         "pv_ja": "audio/053_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "The phone company <span class=\"pv-hit\">cut</span> <span class=\"pv-hit\">off</span> our phone because we didn't pay the bill."
     },
     {
       "id": "054",
@@ -1059,7 +1112,8 @@
         "sent_ja": "audio/054_sent_ja.mp3",
         "pv_en": "audio/054_pv_en.mp3",
         "pv_ja": "audio/054_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "My grandparents <span class=\"pv-hit\">cut</span> my father <span class=\"pv-hit\">off</span> when he remarried."
     },
     {
       "id": "055",
@@ -1078,7 +1132,8 @@
         "sent_ja": "audio/055_sent_ja.mp3",
         "pv_en": "audio/055_pv_en.mp3",
         "pv_ja": "audio/055_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I <span class=\"pv-hit\">cut</span> this ad <span class=\"pv-hit\">out</span> of the newspaper."
     },
     {
       "id": "056",
@@ -1097,7 +1152,8 @@
         "sent_ja": "audio/056_sent_ja.mp3",
         "pv_en": "audio/056_pv_en.mp3",
         "pv_ja": "audio/056_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "He's lucky to be alive. His shop was <span class=\"pv-hit\">done</span> <span class=\"pv-hit\">over</span> by a street gang."
     },
     {
       "id": "057",
@@ -1116,7 +1172,8 @@
         "sent_ja": "audio/057_sent_ja.mp3",
         "pv_en": "audio/057_pv_en.mp3",
         "pv_ja": "audio/057_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "My teacher wants me to <span class=\"pv-hit\">do</span> my essay <span class=\"pv-hit\">over</span> because she doesn't like my topic."
     },
     {
       "id": "058",
@@ -1135,7 +1192,8 @@
         "sent_ja": "audio/058_sent_ja.mp3",
         "pv_en": "audio/058_pv_en.mp3",
         "pv_ja": "audio/058_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "It's time to <span class=\"pv-hit\">do</span> <span class=\"pv-hit\">away with</span> all of these old tax records."
     },
     {
       "id": "059",
@@ -1154,7 +1212,8 @@
         "sent_ja": "audio/059_sent_ja.mp3",
         "pv_en": "audio/059_pv_en.mp3",
         "pv_ja": "audio/059_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "<span class=\"pv-hit\">Do</span> your coat <span class=\"pv-hit\">up</span> before you go outside. It's snowing!"
     },
     {
       "id": "060",
@@ -1173,7 +1232,8 @@
         "sent_ja": "audio/060_sent_ja.mp3",
         "pv_en": "audio/060_pv_en.mp3",
         "pv_ja": "audio/060_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "It's a fancy restaurant so we have to <span class=\"pv-hit\">dress</span> <span class=\"pv-hit\">up</span>."
     },
     {
       "id": "061",
@@ -1192,7 +1252,8 @@
         "sent_ja": "audio/061_sent_ja.mp3",
         "pv_en": "audio/061_pv_en.mp3",
         "pv_ja": "audio/061_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Andrea <span class=\"pv-hit\">dropped</span> <span class=\"pv-hit\">back</span> to third place when she fell off her bike."
     },
     {
       "id": "062",
@@ -1211,7 +1272,8 @@
         "sent_ja": "audio/062_sent_ja.mp3",
         "pv_en": "audio/062_pv_en.mp3",
         "pv_ja": "audio/062_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I might <span class=\"pv-hit\">drop</span> <span class=\"pv-hit\">in</span>/by/over for tea sometime this week."
     },
     {
       "id": "063",
@@ -1230,7 +1292,8 @@
         "sent_ja": "audio/063_sent_ja.mp3",
         "pv_en": "audio/063_pv_en.mp3",
         "pv_ja": "audio/063_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I have to <span class=\"pv-hit\">drop</span> my sister <span class=\"pv-hit\">off</span> at work before I come over."
     },
     {
       "id": "064",
@@ -1249,7 +1312,8 @@
         "sent_ja": "audio/064_sent_ja.mp3",
         "pv_en": "audio/064_pv_en.mp3",
         "pv_ja": "audio/064_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I <span class=\"pv-hit\">dropped</span> <span class=\"pv-hit\">out</span> of Science because it was too difficult."
     },
     {
       "id": "065",
@@ -1268,7 +1332,8 @@
         "sent_ja": "audio/065_sent_ja.mp3",
         "pv_en": "audio/065_pv_en.mp3",
         "pv_ja": "audio/065_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I don't feel like cooking tonight. Let's <span class=\"pv-hit\">eat</span> <span class=\"pv-hit\">out</span>."
     },
     {
       "id": "066",
@@ -1287,7 +1352,8 @@
         "sent_ja": "audio/066_sent_ja.mp3",
         "pv_en": "audio/066_pv_en.mp3",
         "pv_ja": "audio/066_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "We <span class=\"pv-hit\">ended</span> <span class=\"pv-hit\">up</span> renting a movie instead of going to the theatre."
     },
     {
       "id": "067",
@@ -1306,7 +1372,8 @@
         "sent_ja": "audio/067_sent_ja.mp3",
         "pv_en": "audio/067_pv_en.mp3",
         "pv_ja": "audio/067_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "My new dress <span class=\"pv-hit\">fell</span> <span class=\"pv-hit\">apart</span> in the washing machine."
     },
     {
       "id": "068",
@@ -1325,7 +1392,8 @@
         "sent_ja": "audio/068_sent_ja.mp3",
         "pv_en": "audio/068_pv_en.mp3",
         "pv_ja": "audio/068_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "The picture that you hung up last night <span class=\"pv-hit\">fell</span> <span class=\"pv-hit\">down</span> this morning."
     },
     {
       "id": "069",
@@ -1344,7 +1412,8 @@
         "sent_ja": "audio/069_sent_ja.mp3",
         "pv_en": "audio/069_pv_en.mp3",
         "pv_ja": "audio/069_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "The money must have <span class=\"pv-hit\">fallen</span> <span class=\"pv-hit\">out</span> of my pocket."
     },
     {
       "id": "070",
@@ -1363,7 +1432,8 @@
         "sent_ja": "audio/070_sent_ja.mp3",
         "pv_en": "audio/070_pv_en.mp3",
         "pv_ja": "audio/070_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "His hair started to <span class=\"pv-hit\">fall</span> <span class=\"pv-hit\">out</span> when he was only 35."
     },
     {
       "id": "071",
@@ -1382,7 +1452,8 @@
         "sent_ja": "audio/071_sent_ja.mp3",
         "pv_en": "audio/071_pv_en.mp3",
         "pv_ja": "audio/071_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I need to <span class=\"pv-hit\">figure</span> <span class=\"pv-hit\">out</span> how to fit the piano and the bookshelf in this room."
     },
     {
       "id": "072",
@@ -1401,7 +1472,8 @@
         "sent_ja": "audio/072_sent_ja.mp3",
         "pv_en": "audio/072_pv_en.mp3",
         "pv_ja": "audio/072_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Please <span class=\"pv-hit\">fill</span> <span class=\"pv-hit\">in</span> the form with your name, address, and phone number."
     },
     {
       "id": "073",
@@ -1420,7 +1492,8 @@
         "sent_ja": "audio/073_sent_ja.mp3",
         "pv_en": "audio/073_pv_en.mp3",
         "pv_ja": "audio/073_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "The form must be <span class=\"pv-hit\">filled</span> <span class=\"pv-hit\">out</span> in capital letters."
     },
     {
       "id": "074",
@@ -1439,7 +1512,8 @@
         "sent_ja": "audio/074_sent_ja.mp3",
         "pv_en": "audio/074_pv_en.mp3",
         "pv_ja": "audio/074_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I always <span class=\"pv-hit\">fill</span> the water jug <span class=\"pv-hit\">up</span> when it is empty."
     },
     {
       "id": "075",
@@ -1458,7 +1532,8 @@
         "sent_ja": "audio/075_sent_ja.mp3",
         "pv_en": "audio/075_pv_en.mp3",
         "pv_ja": "audio/075_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "We don't know where he lives. How can we <span class=\"pv-hit\">find</span> <span class=\"pv-hit\">out</span>?"
     },
     {
       "id": "076",
@@ -1477,7 +1552,8 @@
         "sent_ja": "audio/076_sent_ja.mp3",
         "pv_en": "audio/076_pv_en.mp3",
         "pv_ja": "audio/076_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "We tried to keep the time of the party a secret, but Samantha <span class=\"pv-hit\">found</span> it <span class=\"pv-hit\">out</span>."
     },
     {
       "id": "077",
@@ -1496,7 +1572,8 @@
         "sent_ja": "audio/077_sent_ja.mp3",
         "pv_en": "audio/077_pv_en.mp3",
         "pv_ja": "audio/077_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I tried to <span class=\"pv-hit\">get</span> my point <span class=\"pv-hit\">across</span>/over to the judge but she wouldn't listen."
     },
     {
       "id": "078",
@@ -1515,7 +1592,8 @@
         "sent_ja": "audio/078_sent_ja.mp3",
         "pv_en": "audio/078_pv_en.mp3",
         "pv_ja": "audio/078_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I was surprised how well my new girlfriend and my sister <span class=\"pv-hit\">got</span> <span class=\"pv-hit\">along</span>/on."
     },
     {
       "id": "079",
@@ -1534,7 +1612,8 @@
         "sent_ja": "audio/079_sent_ja.mp3",
         "pv_en": "audio/079_pv_en.mp3",
         "pv_ja": "audio/079_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "My grandfather can <span class=\"pv-hit\">get</span> <span class=\"pv-hit\">around</span> fine in his new wheelchair."
     },
     {
       "id": "080",
@@ -1553,7 +1632,8 @@
         "sent_ja": "audio/080_sent_ja.mp3",
         "pv_en": "audio/080_pv_en.mp3",
         "pv_ja": "audio/080_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "We worked so hard this year that we had to <span class=\"pv-hit\">get</span> <span class=\"pv-hit\">away</span> for a week."
     },
     {
       "id": "081",
@@ -1572,7 +1652,8 @@
         "sent_ja": "audio/081_sent_ja.mp3",
         "pv_en": "audio/081_pv_en.mp3",
         "pv_ja": "audio/081_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Jason always <span class=\"pv-hit\">gets</span> <span class=\"pv-hit\">away with</span> cheating in his maths tests."
     },
     {
       "id": "082",
@@ -1591,7 +1672,8 @@
         "sent_ja": "audio/082_sent_ja.mp3",
         "pv_en": "audio/082_pv_en.mp3",
         "pv_ja": "audio/082_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "We <span class=\"pv-hit\">got</span> <span class=\"pv-hit\">back</span> from our vacation last week."
     },
     {
       "id": "083",
@@ -1610,7 +1692,8 @@
         "sent_ja": "audio/083_sent_ja.mp3",
         "pv_en": "audio/083_pv_en.mp3",
         "pv_ja": "audio/083_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Liz finally <span class=\"pv-hit\">got</span> her Science notes <span class=\"pv-hit\">back</span> from my roommate."
     },
     {
       "id": "084",
@@ -1629,7 +1712,8 @@
         "sent_ja": "audio/084_sent_ja.mp3",
         "pv_en": "audio/084_pv_en.mp3",
         "pv_ja": "audio/084_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "My sister <span class=\"pv-hit\">got</span> <span class=\"pv-hit\">back at</span> me for stealing her shoes. She stole my favourite hat."
     },
     {
       "id": "085",
@@ -1648,7 +1732,8 @@
         "sent_ja": "audio/085_sent_ja.mp3",
         "pv_en": "audio/085_pv_en.mp3",
         "pv_ja": "audio/085_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I finally <span class=\"pv-hit\">got</span> <span class=\"pv-hit\">back into</span> my novel and finished it."
     },
     {
       "id": "086",
@@ -1667,7 +1752,8 @@
         "sent_ja": "audio/086_sent_ja.mp3",
         "pv_en": "audio/086_pv_en.mp3",
         "pv_ja": "audio/086_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "We're going to freeze out here if you don't let us <span class=\"pv-hit\">get</span> <span class=\"pv-hit\">on</span> the bus."
     },
     {
       "id": "087",
@@ -1686,7 +1772,8 @@
         "sent_ja": "audio/087_sent_ja.mp3",
         "pv_en": "audio/087_pv_en.mp3",
         "pv_ja": "audio/087_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I just <span class=\"pv-hit\">got</span> <span class=\"pv-hit\">over</span> the flu and now my sister has it."
     },
     {
       "id": "088",
@@ -1705,7 +1792,8 @@
         "sent_ja": "audio/088_sent_ja.mp3",
         "pv_en": "audio/088_pv_en.mp3",
         "pv_ja": "audio/088_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "The company will have to close if it can't <span class=\"pv-hit\">get</span> <span class=\"pv-hit\">over</span> the new regulations."
     },
     {
       "id": "089",
@@ -1724,7 +1812,8 @@
         "sent_ja": "audio/089_sent_ja.mp3",
         "pv_en": "audio/089_pv_en.mp3",
         "pv_ja": "audio/089_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I don't know when I am going to <span class=\"pv-hit\">get</span> <span class=\"pv-hit\">round to</span> writing the thank you cards."
     },
     {
       "id": "090",
@@ -1743,7 +1832,8 @@
         "sent_ja": "audio/090_sent_ja.mp3",
         "pv_en": "audio/090_pv_en.mp3",
         "pv_ja": "audio/090_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Let's <span class=\"pv-hit\">get</span> <span class=\"pv-hit\">together</span> for a BBQ this weekend."
     },
     {
       "id": "091",
@@ -1762,7 +1852,8 @@
         "sent_ja": "audio/091_sent_ja.mp3",
         "pv_en": "audio/091_pv_en.mp3",
         "pv_ja": "audio/091_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I <span class=\"pv-hit\">got</span> <span class=\"pv-hit\">up</span> early today to study for my exam."
     },
     {
       "id": "092",
@@ -1781,7 +1872,8 @@
         "sent_ja": "audio/092_sent_ja.mp3",
         "pv_en": "audio/092_pv_en.mp3",
         "pv_ja": "audio/092_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "You should <span class=\"pv-hit\">get</span> <span class=\"pv-hit\">up</span> and give the elderly man your seat."
     },
     {
       "id": "093",
@@ -1800,7 +1892,8 @@
         "sent_ja": "audio/093_sent_ja.mp3",
         "pv_en": "audio/093_pv_en.mp3",
         "pv_ja": "audio/093_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "His wife <span class=\"pv-hit\">gave</span> him <span class=\"pv-hit\">away</span> to the police."
     },
     {
       "id": "094",
@@ -1819,7 +1912,8 @@
         "sent_ja": "audio/094_sent_ja.mp3",
         "pv_en": "audio/094_pv_en.mp3",
         "pv_ja": "audio/094_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "My father <span class=\"pv-hit\">gave</span> me <span class=\"pv-hit\">away</span> at my wedding."
     },
     {
       "id": "095",
@@ -1838,7 +1932,8 @@
         "sent_ja": "audio/095_sent_ja.mp3",
         "pv_en": "audio/095_pv_en.mp3",
         "pv_ja": "audio/095_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "My little sister <span class=\"pv-hit\">gave</span> the surprise party <span class=\"pv-hit\">away</span> by accident."
     },
     {
       "id": "096",
@@ -1857,7 +1952,8 @@
         "sent_ja": "audio/096_sent_ja.mp3",
         "pv_en": "audio/096_pv_en.mp3",
         "pv_ja": "audio/096_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "The library was <span class=\"pv-hit\">giving</span> <span class=\"pv-hit\">away</span> old books on Friday."
     },
     {
       "id": "097",
@@ -1876,7 +1972,8 @@
         "sent_ja": "audio/097_sent_ja.mp3",
         "pv_en": "audio/097_pv_en.mp3",
         "pv_ja": "audio/097_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I have to <span class=\"pv-hit\">give</span> these skates <span class=\"pv-hit\">back</span> to Franz before his hockey game."
     },
     {
       "id": "098",
@@ -1895,7 +1992,8 @@
         "sent_ja": "audio/098_sent_ja.mp3",
         "pv_en": "audio/098_pv_en.mp3",
         "pv_ja": "audio/098_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "My boyfriend didn't want to go to the ballet, but he finally <span class=\"pv-hit\">gave</span> <span class=\"pv-hit\">in</span>."
     },
     {
       "id": "099",
@@ -1914,7 +2012,8 @@
         "sent_ja": "audio/099_sent_ja.mp3",
         "pv_en": "audio/099_pv_en.mp3",
         "pv_ja": "audio/099_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "They were <span class=\"pv-hit\">giving</span> <span class=\"pv-hit\">out</span> free perfume samples at the department store."
     },
     {
       "id": "100",
@@ -1933,7 +2032,8 @@
         "sent_ja": "audio/100_sent_ja.mp3",
         "pv_en": "audio/100_pv_en.mp3",
         "pv_ja": "audio/100_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I am <span class=\"pv-hit\">giving</span> <span class=\"pv-hit\">up</span> smoking as of January 1st."
     },
     {
       "id": "101",
@@ -1952,7 +2052,8 @@
         "sent_ja": "audio/101_sent_ja.mp3",
         "pv_en": "audio/101_pv_en.mp3",
         "pv_ja": "audio/101_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "My maths homework was too difficult so I <span class=\"pv-hit\">gave</span> <span class=\"pv-hit\">up</span>."
     },
     {
       "id": "102",
@@ -1971,7 +2072,8 @@
         "sent_ja": "audio/102_sent_ja.mp3",
         "pv_en": "audio/102_pv_en.mp3",
         "pv_ja": "audio/102_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "My brother tried to <span class=\"pv-hit\">go</span> <span class=\"pv-hit\">after</span> the thief in his car."
     },
     {
       "id": "103",
@@ -1990,7 +2092,8 @@
         "sent_ja": "audio/103_sent_ja.mp3",
         "pv_en": "audio/103_pv_en.mp3",
         "pv_ja": "audio/103_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I <span class=\"pv-hit\">went</span> <span class=\"pv-hit\">after</span> my dream and now I am a published writer."
     },
     {
       "id": "104",
@@ -2009,7 +2112,8 @@
         "sent_ja": "audio/104_sent_ja.mp3",
         "pv_en": "audio/104_pv_en.mp3",
         "pv_ja": "audio/104_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "We are <span class=\"pv-hit\">going</span> <span class=\"pv-hit\">against</span> the best soccer team in the city tonight."
     },
     {
       "id": "105",
@@ -2028,7 +2132,8 @@
         "sent_ja": "audio/105_sent_ja.mp3",
         "pv_en": "audio/105_pv_en.mp3",
         "pv_ja": "audio/105_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Please <span class=\"pv-hit\">go</span> <span class=\"pv-hit\">ahead</span> and eat before the food gets cold."
     },
     {
       "id": "106",
@@ -2047,7 +2152,8 @@
         "sent_ja": "audio/106_sent_ja.mp3",
         "pv_en": "audio/106_pv_en.mp3",
         "pv_ja": "audio/106_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I have to <span class=\"pv-hit\">go</span> <span class=\"pv-hit\">back</span> home and get my lunch."
     },
     {
       "id": "107",
@@ -2066,7 +2172,8 @@
         "sent_ja": "audio/107_sent_ja.mp3",
         "pv_en": "audio/107_pv_en.mp3",
         "pv_ja": "audio/107_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "We're <span class=\"pv-hit\">going</span> <span class=\"pv-hit\">out</span> for dinner tonight."
     },
     {
       "id": "108",
@@ -2085,7 +2192,8 @@
         "sent_ja": "audio/108_sent_ja.mp3",
         "pv_en": "audio/108_pv_en.mp3",
         "pv_ja": "audio/108_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Jesse has been <span class=\"pv-hit\">going</span> <span class=\"pv-hit\">out with</span> Luke since they met last winter."
     },
     {
       "id": "109",
@@ -2104,7 +2212,8 @@
         "sent_ja": "audio/109_sent_ja.mp3",
         "pv_en": "audio/109_pv_en.mp3",
         "pv_ja": "audio/109_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Please <span class=\"pv-hit\">go</span> <span class=\"pv-hit\">over</span> your answers before you submit your test."
     },
     {
       "id": "110",
@@ -2123,7 +2232,8 @@
         "sent_ja": "audio/110_sent_ja.mp3",
         "pv_en": "audio/110_pv_en.mp3",
         "pv_ja": "audio/110_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I haven't seen Tina for a long time. I think I'll <span class=\"pv-hit\">go</span> <span class=\"pv-hit\">over</span> for an hour or two."
     },
     {
       "id": "111",
@@ -2142,7 +2252,8 @@
         "sent_ja": "audio/111_sent_ja.mp3",
         "pv_en": "audio/111_pv_en.mp3",
         "pv_ja": "audio/111_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "When I was young, we <span class=\"pv-hit\">went</span> <span class=\"pv-hit\">without</span> winter boots."
     },
     {
       "id": "112",
@@ -2161,7 +2272,8 @@
         "sent_ja": "audio/112_sent_ja.mp3",
         "pv_en": "audio/112_pv_en.mp3",
         "pv_ja": "audio/112_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "My best friend and I <span class=\"pv-hit\">grew</span> <span class=\"pv-hit\">apart</span> after she changed schools."
     },
     {
       "id": "113",
@@ -2180,7 +2292,8 @@
         "sent_ja": "audio/113_sent_ja.mp3",
         "pv_en": "audio/113_pv_en.mp3",
         "pv_ja": "audio/113_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "My roses <span class=\"pv-hit\">grew</span> <span class=\"pv-hit\">back</span> this summer."
     },
     {
       "id": "114",
@@ -2199,7 +2312,8 @@
         "sent_ja": "audio/114_sent_ja.mp3",
         "pv_en": "audio/114_pv_en.mp3",
         "pv_ja": "audio/114_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "This bike is too big for him now, but he should <span class=\"pv-hit\">grow</span> <span class=\"pv-hit\">into</span> it by next year."
     },
     {
       "id": "115",
@@ -2218,7 +2332,8 @@
         "sent_ja": "audio/115_sent_ja.mp3",
         "pv_en": "audio/115_pv_en.mp3",
         "pv_ja": "audio/115_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Elizabeth needs a new pair of shoes because she has <span class=\"pv-hit\">grown</span> <span class=\"pv-hit\">out of</span> her old ones."
     },
     {
       "id": "116",
@@ -2237,7 +2352,8 @@
         "sent_ja": "audio/116_sent_ja.mp3",
         "pv_en": "audio/116_pv_en.mp3",
         "pv_ja": "audio/116_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "When Jack <span class=\"pv-hit\">grows</span> <span class=\"pv-hit\">up</span> he wants to be a fireman."
     },
     {
       "id": "117",
@@ -2256,7 +2372,8 @@
         "sent_ja": "audio/117_sent_ja.mp3",
         "pv_en": "audio/117_pv_en.mp3",
         "pv_ja": "audio/117_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I <span class=\"pv-hit\">handed</span> my old comic books <span class=\"pv-hit\">down</span> to my little cousin."
     },
     {
       "id": "118",
@@ -2275,7 +2392,8 @@
         "sent_ja": "audio/118_sent_ja.mp3",
         "pv_en": "audio/118_pv_en.mp3",
         "pv_ja": "audio/118_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I have to <span class=\"pv-hit\">hand</span> <span class=\"pv-hit\">in</span> my essay by Friday."
     },
     {
       "id": "119",
@@ -2294,7 +2412,8 @@
         "sent_ja": "audio/119_sent_ja.mp3",
         "pv_en": "audio/119_pv_en.mp3",
         "pv_ja": "audio/119_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "We will <span class=\"pv-hit\">hand</span> <span class=\"pv-hit\">out</span> the invitations at the door."
     },
     {
       "id": "120",
@@ -2313,7 +2432,8 @@
         "sent_ja": "audio/120_sent_ja.mp3",
         "pv_en": "audio/120_pv_en.mp3",
         "pv_ja": "audio/120_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "The police asked the man to <span class=\"pv-hit\">hand</span> <span class=\"pv-hit\">over</span> his wallet and his weapons."
     },
     {
       "id": "121",
@@ -2332,7 +2452,8 @@
         "sent_ja": "audio/121_sent_ja.mp3",
         "pv_en": "audio/121_pv_en.mp3",
         "pv_ja": "audio/121_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "<span class=\"pv-hit\">Hang</span> <span class=\"pv-hit\">in</span> there. I'm sure you'll find a job very soon."
     },
     {
       "id": "122",
@@ -2351,7 +2472,8 @@
         "sent_ja": "audio/122_sent_ja.mp3",
         "pv_en": "audio/122_pv_en.mp3",
         "pv_ja": "audio/122_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "<span class=\"pv-hit\">Hang</span> <span class=\"pv-hit\">on</span> while I grab my coat and shoes!"
     },
     {
       "id": "123",
@@ -2370,7 +2492,8 @@
         "sent_ja": "audio/123_sent_ja.mp3",
         "pv_en": "audio/123_pv_en.mp3",
         "pv_ja": "audio/123_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Instead of going to the party we are just going to <span class=\"pv-hit\">hang</span> <span class=\"pv-hit\">out</span> at my place."
     },
     {
       "id": "124",
@@ -2389,7 +2512,8 @@
         "sent_ja": "audio/124_sent_ja.mp3",
         "pv_en": "audio/124_pv_en.mp3",
         "pv_ja": "audio/124_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "He didn't say goodbye before he <span class=\"pv-hit\">hung</span> <span class=\"pv-hit\">up</span>."
     },
     {
       "id": "125",
@@ -2408,7 +2532,8 @@
         "sent_ja": "audio/125_sent_ja.mp3",
         "pv_en": "audio/125_pv_en.mp3",
         "pv_ja": "audio/125_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I had to <span class=\"pv-hit\">hold</span> my dog <span class=\"pv-hit\">back</span> because there was a cat in the park."
     },
     {
       "id": "126",
@@ -2427,7 +2552,8 @@
         "sent_ja": "audio/126_sent_ja.mp3",
         "pv_en": "audio/126_pv_en.mp3",
         "pv_ja": "audio/126_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Jamie <span class=\"pv-hit\">held</span> <span class=\"pv-hit\">back</span> his tears at his grandfather's funeral."
     },
     {
       "id": "127",
@@ -2446,7 +2572,8 @@
         "sent_ja": "audio/127_sent_ja.mp3",
         "pv_en": "audio/127_pv_en.mp3",
         "pv_ja": "audio/127_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Please <span class=\"pv-hit\">hold</span> <span class=\"pv-hit\">on</span> while I transfer you to the Sales Department."
     },
     {
       "id": "128",
@@ -2465,7 +2592,8 @@
         "sent_ja": "audio/128_sent_ja.mp3",
         "pv_en": "audio/128_pv_en.mp3",
         "pv_ja": "audio/128_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "<span class=\"pv-hit\">Hold</span> <span class=\"pv-hit\">onto</span> your hat because it's very windy outside."
     },
     {
       "id": "129",
@@ -2484,7 +2612,8 @@
         "sent_ja": "audio/129_sent_ja.mp3",
         "pv_en": "audio/129_pv_en.mp3",
         "pv_ja": "audio/129_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "A man in a black mask <span class=\"pv-hit\">held</span> the bank <span class=\"pv-hit\">up</span> this morning."
     },
     {
       "id": "130",
@@ -2503,7 +2632,8 @@
         "sent_ja": "audio/130_sent_ja.mp3",
         "pv_en": "audio/130_pv_en.mp3",
         "pv_ja": "audio/130_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "<span class=\"pv-hit\">Keep</span> <span class=\"pv-hit\">on</span> stirring until the liquid comes to a boil."
     },
     {
       "id": "131",
@@ -2522,7 +2652,8 @@
         "sent_ja": "audio/131_sent_ja.mp3",
         "pv_en": "audio/131_pv_en.mp3",
         "pv_ja": "audio/131_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "We <span class=\"pv-hit\">kept</span> our relationship <span class=\"pv-hit\">from</span> our parents for two years."
     },
     {
       "id": "132",
@@ -2541,7 +2672,8 @@
         "sent_ja": "audio/132_sent_ja.mp3",
         "pv_en": "audio/132_pv_en.mp3",
         "pv_ja": "audio/132_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Try to <span class=\"pv-hit\">keep</span> the wet dog <span class=\"pv-hit\">out</span> of the living room."
     },
     {
       "id": "133",
@@ -2560,7 +2692,8 @@
         "sent_ja": "audio/133_sent_ja.mp3",
         "pv_en": "audio/133_pv_en.mp3",
         "pv_ja": "audio/133_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "If you <span class=\"pv-hit\">keep</span> those results <span class=\"pv-hit\">up</span> you will get into a great college."
     },
     {
       "id": "134",
@@ -2579,7 +2712,8 @@
         "sent_ja": "audio/134_sent_ja.mp3",
         "pv_en": "audio/134_pv_en.mp3",
         "pv_ja": "audio/134_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I need you to be on time. Don't <span class=\"pv-hit\">let</span> me <span class=\"pv-hit\">down</span> this time."
     },
     {
       "id": "135",
@@ -2598,7 +2732,8 @@
         "sent_ja": "audio/135_sent_ja.mp3",
         "pv_en": "audio/135_pv_en.mp3",
         "pv_ja": "audio/135_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Can you <span class=\"pv-hit\">let</span> the cat <span class=\"pv-hit\">in</span> before you go to school?"
     },
     {
       "id": "136",
@@ -2617,7 +2752,8 @@
         "sent_ja": "audio/136_sent_ja.mp3",
         "pv_en": "audio/136_pv_en.mp3",
         "pv_ja": "audio/136_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I can't <span class=\"pv-hit\">log</span> <span class=\"pv-hit\">in</span> to Facebook because I've forgotten my password."
     },
     {
       "id": "137",
@@ -2636,7 +2772,8 @@
         "sent_ja": "audio/137_sent_ja.mp3",
         "pv_en": "audio/137_pv_en.mp3",
         "pv_ja": "audio/137_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "If you don't <span class=\"pv-hit\">log</span> <span class=\"pv-hit\">off</span> somebody could get into your account."
     },
     {
       "id": "138",
@@ -2655,7 +2792,8 @@
         "sent_ja": "audio/138_sent_ja.mp3",
         "pv_en": "audio/138_pv_en.mp3",
         "pv_ja": "audio/138_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I have to <span class=\"pv-hit\">look</span> <span class=\"pv-hit\">after</span> my sick grandmother."
     },
     {
       "id": "139",
@@ -2674,7 +2812,8 @@
         "sent_ja": "audio/139_sent_ja.mp3",
         "pv_en": "audio/139_pv_en.mp3",
         "pv_ja": "audio/139_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Ever since we stole that chocolate bar your dad has <span class=\"pv-hit\">looked</span> <span class=\"pv-hit\">down on</span> me."
     },
     {
       "id": "140",
@@ -2693,7 +2832,8 @@
         "sent_ja": "audio/140_sent_ja.mp3",
         "pv_en": "audio/140_pv_en.mp3",
         "pv_ja": "audio/140_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I'm <span class=\"pv-hit\">looking</span> <span class=\"pv-hit\">for</span> a red dress for the wedding."
     },
     {
       "id": "141",
@@ -2712,7 +2852,8 @@
         "sent_ja": "audio/141_sent_ja.mp3",
         "pv_en": "audio/141_pv_en.mp3",
         "pv_ja": "audio/141_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I'm <span class=\"pv-hit\">looking</span> <span class=\"pv-hit\">forward to</span> the Christmas break."
     },
     {
       "id": "142",
@@ -2731,7 +2872,8 @@
         "sent_ja": "audio/142_sent_ja.mp3",
         "pv_en": "audio/142_pv_en.mp3",
         "pv_ja": "audio/142_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "We are going to <span class=\"pv-hit\">look</span> <span class=\"pv-hit\">into</span> the price of snowboards today."
     },
     {
       "id": "143",
@@ -2750,7 +2892,8 @@
         "sent_ja": "audio/143_sent_ja.mp3",
         "pv_en": "audio/143_pv_en.mp3",
         "pv_ja": "audio/143_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "<span class=\"pv-hit\">Look</span> <span class=\"pv-hit\">out</span>! That car's going to hit you!"
     },
     {
       "id": "144",
@@ -2769,7 +2912,8 @@
         "sent_ja": "audio/144_sent_ja.mp3",
         "pv_en": "audio/144_pv_en.mp3",
         "pv_ja": "audio/144_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Don't forget to <span class=\"pv-hit\">look</span> <span class=\"pv-hit\">out for</span> snakes on the hiking trail."
     },
     {
       "id": "145",
@@ -2788,7 +2932,8 @@
         "sent_ja": "audio/145_sent_ja.mp3",
         "pv_en": "audio/145_pv_en.mp3",
         "pv_ja": "audio/145_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Can you <span class=\"pv-hit\">look</span> <span class=\"pv-hit\">over</span> my essay for spelling mistakes?"
     },
     {
       "id": "146",
@@ -2807,7 +2952,8 @@
         "sent_ja": "audio/146_sent_ja.mp3",
         "pv_en": "audio/146_pv_en.mp3",
         "pv_ja": "audio/146_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "We can <span class=\"pv-hit\">look</span> her phone number <span class=\"pv-hit\">up</span> on the Internet."
     },
     {
       "id": "147",
@@ -2826,7 +2972,8 @@
         "sent_ja": "audio/147_sent_ja.mp3",
         "pv_en": "audio/147_pv_en.mp3",
         "pv_ja": "audio/147_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "My little sister has always <span class=\"pv-hit\">looked</span> <span class=\"pv-hit\">up to</span> me."
     },
     {
       "id": "148",
@@ -2845,7 +2992,8 @@
         "sent_ja": "audio/148_sent_ja.mp3",
         "pv_en": "audio/148_pv_en.mp3",
         "pv_ja": "audio/148_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Josie <span class=\"pv-hit\">made</span> <span class=\"pv-hit\">up</span> a story about why we were late."
     },
     {
       "id": "149",
@@ -2864,7 +3012,8 @@
         "sent_ja": "audio/149_sent_ja.mp3",
         "pv_en": "audio/149_pv_en.mp3",
         "pv_ja": "audio/149_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "We were angry last night, but we <span class=\"pv-hit\">made</span> <span class=\"pv-hit\">up</span> at breakfast."
     },
     {
       "id": "150",
@@ -2883,7 +3032,8 @@
         "sent_ja": "audio/150_sent_ja.mp3",
         "pv_en": "audio/150_pv_en.mp3",
         "pv_ja": "audio/150_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "My sisters <span class=\"pv-hit\">made</span> me <span class=\"pv-hit\">up</span> for my graduation party."
     },
     {
       "id": "151",
@@ -2902,7 +3052,8 @@
         "sent_ja": "audio/151_sent_ja.mp3",
         "pv_en": "audio/151_pv_en.mp3",
         "pv_ja": "audio/151_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I <span class=\"pv-hit\">mixed</span> <span class=\"pv-hit\">up</span> the twins' names again!"
     },
     {
       "id": "152",
@@ -2921,7 +3072,8 @@
         "sent_ja": "audio/152_sent_ja.mp3",
         "pv_en": "audio/152_pv_en.mp3",
         "pv_ja": "audio/152_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "His uncle <span class=\"pv-hit\">passed</span> <span class=\"pv-hit\">away</span> last night after a long illness."
     },
     {
       "id": "153",
@@ -2940,7 +3092,8 @@
         "sent_ja": "audio/153_sent_ja.mp3",
         "pv_en": "audio/153_pv_en.mp3",
         "pv_ja": "audio/153_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "It was so hot in the church that an elderly lady <span class=\"pv-hit\">passed</span> <span class=\"pv-hit\">out</span>."
     },
     {
       "id": "154",
@@ -2959,7 +3112,8 @@
         "sent_ja": "audio/154_sent_ja.mp3",
         "pv_en": "audio/154_pv_en.mp3",
         "pv_ja": "audio/154_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "The professor <span class=\"pv-hit\">passed</span> the textbooks <span class=\"pv-hit\">out</span> before class."
     },
     {
       "id": "155",
@@ -2978,7 +3132,8 @@
         "sent_ja": "audio/155_sent_ja.mp3",
         "pv_en": "audio/155_pv_en.mp3",
         "pv_ja": "audio/155_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I <span class=\"pv-hit\">passed</span> <span class=\"pv-hit\">up</span> the job because I am afraid of change."
     },
     {
       "id": "156",
@@ -2997,7 +3152,8 @@
         "sent_ja": "audio/156_sent_ja.mp3",
         "pv_en": "audio/156_pv_en.mp3",
         "pv_ja": "audio/156_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Thanks for buying my ticket. I'll <span class=\"pv-hit\">pay</span> you <span class=\"pv-hit\">back</span> on Friday."
     },
     {
       "id": "157",
@@ -3016,7 +3172,8 @@
         "sent_ja": "audio/157_sent_ja.mp3",
         "pv_en": "audio/157_pv_en.mp3",
         "pv_ja": "audio/157_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "That bully will <span class=\"pv-hit\">pay</span> <span class=\"pv-hit\">for</span> being mean to my little brother."
     },
     {
       "id": "158",
@@ -3035,7 +3192,8 @@
         "sent_ja": "audio/158_sent_ja.mp3",
         "pv_en": "audio/158_pv_en.mp3",
         "pv_ja": "audio/158_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I <span class=\"pv-hit\">picked</span> <span class=\"pv-hit\">out</span> three sweaters for you to try on."
     },
     {
       "id": "159",
@@ -3054,7 +3212,8 @@
         "sent_ja": "audio/159_sent_ja.mp3",
         "pv_en": "audio/159_pv_en.mp3",
         "pv_ja": "audio/159_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I'll <span class=\"pv-hit\">point</span> my boyfriend <span class=\"pv-hit\">out</span> when he runs by."
     },
     {
       "id": "160",
@@ -3073,7 +3232,8 @@
         "sent_ja": "audio/160_sent_ja.mp3",
         "pv_en": "audio/160_pv_en.mp3",
         "pv_ja": "audio/160_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "You can <span class=\"pv-hit\">put</span> the groceries <span class=\"pv-hit\">down</span> on the kitchen counter."
     },
     {
       "id": "161",
@@ -3092,7 +3252,8 @@
         "sent_ja": "audio/161_sent_ja.mp3",
         "pv_en": "audio/161_pv_en.mp3",
         "pv_ja": "audio/161_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "The students <span class=\"pv-hit\">put</span> the substitute teacher <span class=\"pv-hit\">down</span> because his pants were too short."
     },
     {
       "id": "162",
@@ -3111,7 +3272,8 @@
         "sent_ja": "audio/162_sent_ja.mp3",
         "pv_en": "audio/162_pv_en.mp3",
         "pv_ja": "audio/162_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "We are <span class=\"pv-hit\">putting</span> <span class=\"pv-hit\">off</span> our trip until January because of the hurricane."
     },
     {
       "id": "163",
@@ -3130,7 +3292,8 @@
         "sent_ja": "audio/163_sent_ja.mp3",
         "pv_en": "audio/163_pv_en.mp3",
         "pv_ja": "audio/163_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "The neighbours <span class=\"pv-hit\">put</span> the fire <span class=\"pv-hit\">out</span> before the firemen arrived."
     },
     {
       "id": "164",
@@ -3149,7 +3312,8 @@
         "sent_ja": "audio/164_sent_ja.mp3",
         "pv_en": "audio/164_pv_en.mp3",
         "pv_ja": "audio/164_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I have to <span class=\"pv-hit\">put</span> the crib <span class=\"pv-hit\">together</span> before the baby arrives."
     },
     {
       "id": "165",
@@ -3168,7 +3332,8 @@
         "sent_ja": "audio/165_sent_ja.mp3",
         "pv_en": "audio/165_pv_en.mp3",
         "pv_ja": "audio/165_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I don't think I can <span class=\"pv-hit\">put</span> <span class=\"pv-hit\">up with</span> three small children in the car."
     },
     {
       "id": "166",
@@ -3187,7 +3352,8 @@
         "sent_ja": "audio/166_sent_ja.mp3",
         "pv_en": "audio/166_pv_en.mp3",
         "pv_ja": "audio/166_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Don't forget to <span class=\"pv-hit\">put</span> <span class=\"pv-hit\">on</span> your new earrings for the party."
     },
     {
       "id": "167",
@@ -3206,7 +3372,8 @@
         "sent_ja": "audio/167_sent_ja.mp3",
         "pv_en": "audio/167_pv_en.mp3",
         "pv_ja": "audio/167_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I <span class=\"pv-hit\">ran</span> <span class=\"pv-hit\">into</span> an old school-friend at the mall."
     },
     {
       "id": "168",
@@ -3225,7 +3392,8 @@
         "sent_ja": "audio/168_sent_ja.mp3",
         "pv_en": "audio/168_pv_en.mp3",
         "pv_ja": "audio/168_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I accidentally <span class=\"pv-hit\">ran</span> <span class=\"pv-hit\">over</span> your bicycle in the driveway."
     },
     {
       "id": "169",
@@ -3244,7 +3412,8 @@
         "sent_ja": "audio/169_sent_ja.mp3",
         "pv_en": "audio/169_pv_en.mp3",
         "pv_ja": "audio/169_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Let's <span class=\"pv-hit\">run</span> <span class=\"pv-hit\">over</span>/through these lines one more time before the show."
     },
     {
       "id": "170",
@@ -3263,7 +3432,8 @@
         "sent_ja": "audio/170_sent_ja.mp3",
         "pv_en": "audio/170_pv_en.mp3",
         "pv_ja": "audio/170_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "The child <span class=\"pv-hit\">ran</span> <span class=\"pv-hit\">away</span> from home and has been missing for three days."
     },
     {
       "id": "171",
@@ -3282,7 +3452,8 @@
         "sent_ja": "audio/171_sent_ja.mp3",
         "pv_en": "audio/171_pv_en.mp3",
         "pv_ja": "audio/171_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "We <span class=\"pv-hit\">ran</span> <span class=\"pv-hit\">out</span> of shampoo so I had to wash my hair with soap."
     },
     {
       "id": "172",
@@ -3301,7 +3472,8 @@
         "sent_ja": "audio/172_sent_ja.mp3",
         "pv_en": "audio/172_pv_en.mp3",
         "pv_ja": "audio/172_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "My letter got <span class=\"pv-hit\">sent</span> <span class=\"pv-hit\">back</span> to me because I used the wrong stamp."
     },
     {
       "id": "173",
@@ -3320,7 +3492,8 @@
         "sent_ja": "audio/173_sent_ja.mp3",
         "pv_en": "audio/173_pv_en.mp3",
         "pv_ja": "audio/173_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Our boss <span class=\"pv-hit\">set</span> a meeting <span class=\"pv-hit\">up</span> with the president of the company."
     },
     {
       "id": "174",
@@ -3339,7 +3512,8 @@
         "sent_ja": "audio/174_sent_ja.mp3",
         "pv_en": "audio/174_pv_en.mp3",
         "pv_ja": "audio/174_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "The police <span class=\"pv-hit\">set</span> <span class=\"pv-hit\">up</span> the car thief by using a hidden camera."
     },
     {
       "id": "175",
@@ -3358,7 +3532,8 @@
         "sent_ja": "audio/175_sent_ja.mp3",
         "pv_en": "audio/175_pv_en.mp3",
         "pv_ja": "audio/175_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I want to <span class=\"pv-hit\">shop</span> <span class=\"pv-hit\">around</span> a little before I decide on these boots."
     },
     {
       "id": "176",
@@ -3377,7 +3552,8 @@
         "sent_ja": "audio/176_sent_ja.mp3",
         "pv_en": "audio/176_pv_en.mp3",
         "pv_ja": "audio/176_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "He always <span class=\"pv-hit\">shows</span> <span class=\"pv-hit\">off</span> on his skateboard"
     },
     {
       "id": "177",
@@ -3396,7 +3572,8 @@
         "sent_ja": "audio/177_sent_ja.mp3",
         "pv_en": "audio/177_pv_en.mp3",
         "pv_ja": "audio/177_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "You should <span class=\"pv-hit\">sleep</span> <span class=\"pv-hit\">over</span> tonight if the weather is too bad to drive home."
     },
     {
       "id": "178",
@@ -3415,7 +3592,8 @@
         "sent_ja": "audio/178_sent_ja.mp3",
         "pv_en": "audio/178_pv_en.mp3",
         "pv_ja": "audio/178_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "We need to <span class=\"pv-hit\">sort</span> the bills <span class=\"pv-hit\">out</span> before the first of the month."
     },
     {
       "id": "179",
@@ -3434,7 +3612,8 @@
         "sent_ja": "audio/179_sent_ja.mp3",
         "pv_en": "audio/179_pv_en.mp3",
         "pv_ja": "audio/179_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "You will lose weight if you <span class=\"pv-hit\">stick</span> <span class=\"pv-hit\">to</span> the diet."
     },
     {
       "id": "180",
@@ -3453,7 +3632,8 @@
         "sent_ja": "audio/180_sent_ja.mp3",
         "pv_en": "audio/180_pv_en.mp3",
         "pv_ja": "audio/180_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "The light's too bright. Could you <span class=\"pv-hit\">switch</span> it <span class=\"pv-hit\">off</span>."
     },
     {
       "id": "181",
@@ -3472,7 +3652,8 @@
         "sent_ja": "audio/181_sent_ja.mp3",
         "pv_en": "audio/181_pv_en.mp3",
         "pv_ja": "audio/181_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "We heard the news as soon as we <span class=\"pv-hit\">switched</span> <span class=\"pv-hit\">on</span> the car radio."
     },
     {
       "id": "182",
@@ -3491,7 +3672,8 @@
         "sent_ja": "audio/182_sent_ja.mp3",
         "pv_en": "audio/182_pv_en.mp3",
         "pv_ja": "audio/182_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I <span class=\"pv-hit\">take</span> <span class=\"pv-hit\">after</span> my mother. We are both impatient."
     },
     {
       "id": "183",
@@ -3510,7 +3692,8 @@
         "sent_ja": "audio/183_sent_ja.mp3",
         "pv_en": "audio/183_pv_en.mp3",
         "pv_ja": "audio/183_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "He <span class=\"pv-hit\">took</span> the car brakes <span class=\"pv-hit\">apart</span> and found the problem."
     },
     {
       "id": "184",
@@ -3529,7 +3712,8 @@
         "sent_ja": "audio/184_sent_ja.mp3",
         "pv_en": "audio/184_pv_en.mp3",
         "pv_ja": "audio/184_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I have to <span class=\"pv-hit\">take</span> our new TV <span class=\"pv-hit\">back</span> because it doesn't work."
     },
     {
       "id": "185",
@@ -3548,7 +3732,8 @@
         "sent_ja": "audio/185_sent_ja.mp3",
         "pv_en": "audio/185_pv_en.mp3",
         "pv_ja": "audio/185_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "My plane <span class=\"pv-hit\">takes</span> <span class=\"pv-hit\">off</span> in five minutes."
     },
     {
       "id": "186",
@@ -3567,7 +3752,8 @@
         "sent_ja": "audio/186_sent_ja.mp3",
         "pv_en": "audio/186_pv_en.mp3",
         "pv_ja": "audio/186_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "<span class=\"pv-hit\">Take</span> <span class=\"pv-hit\">off</span> your socks and shoes and come in the lake!"
     },
     {
       "id": "187",
@@ -3586,7 +3772,8 @@
         "sent_ja": "audio/187_sent_ja.mp3",
         "pv_en": "audio/187_pv_en.mp3",
         "pv_ja": "audio/187_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Can you <span class=\"pv-hit\">take</span> the garbage <span class=\"pv-hit\">out</span> to the street for me?"
     },
     {
       "id": "188",
@@ -3605,7 +3792,8 @@
         "sent_ja": "audio/188_sent_ja.mp3",
         "pv_en": "audio/188_pv_en.mp3",
         "pv_ja": "audio/188_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "My grandparents <span class=\"pv-hit\">took</span> us <span class=\"pv-hit\">out</span> for dinner and a movie."
     },
     {
       "id": "189",
@@ -3624,7 +3812,8 @@
         "sent_ja": "audio/189_sent_ja.mp3",
         "pv_en": "audio/189_pv_en.mp3",
         "pv_ja": "audio/189_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I <span class=\"pv-hit\">tore</span> <span class=\"pv-hit\">up</span> my ex-boyfriend's letters and gave them back to him."
     },
     {
       "id": "190",
@@ -3643,7 +3832,8 @@
         "sent_ja": "audio/190_sent_ja.mp3",
         "pv_en": "audio/190_pv_en.mp3",
         "pv_ja": "audio/190_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "When I <span class=\"pv-hit\">think</span> <span class=\"pv-hit\">back</span> on my youth, I wish I had studied harder."
     },
     {
       "id": "191",
@@ -3662,7 +3852,8 @@
         "sent_ja": "audio/191_sent_ja.mp3",
         "pv_en": "audio/191_pv_en.mp3",
         "pv_ja": "audio/191_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I'll have to <span class=\"pv-hit\">think</span> this job offer <span class=\"pv-hit\">over</span> before I make my final decision."
     },
     {
       "id": "192",
@@ -3681,7 +3872,8 @@
         "sent_ja": "audio/192_sent_ja.mp3",
         "pv_en": "audio/192_pv_en.mp3",
         "pv_ja": "audio/192_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "We <span class=\"pv-hit\">threw</span> our old furniture <span class=\"pv-hit\">away</span> when we won the lottery."
     },
     {
       "id": "193",
@@ -3700,7 +3892,8 @@
         "sent_ja": "audio/193_sent_ja.mp3",
         "pv_en": "audio/193_pv_en.mp3",
         "pv_ja": "audio/193_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Please <span class=\"pv-hit\">turn</span> the TV <span class=\"pv-hit\">down</span> while the guests are here."
     },
     {
       "id": "194",
@@ -3719,7 +3912,8 @@
         "sent_ja": "audio/194_sent_ja.mp3",
         "pv_en": "audio/194_pv_en.mp3",
         "pv_ja": "audio/194_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I <span class=\"pv-hit\">turned</span> the job <span class=\"pv-hit\">down</span> because I don't want to move."
     },
     {
       "id": "195",
@@ -3738,7 +3932,8 @@
         "sent_ja": "audio/195_sent_ja.mp3",
         "pv_en": "audio/195_pv_en.mp3",
         "pv_ja": "audio/195_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Your mother wants you to <span class=\"pv-hit\">turn</span> the TV <span class=\"pv-hit\">off</span> and come for dinner."
     },
     {
       "id": "196",
@@ -3757,7 +3952,8 @@
         "sent_ja": "audio/196_sent_ja.mp3",
         "pv_en": "audio/196_pv_en.mp3",
         "pv_ja": "audio/196_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "It's too dark in here. Let's <span class=\"pv-hit\">turn</span> some lights <span class=\"pv-hit\">on</span>."
     },
     {
       "id": "197",
@@ -3776,7 +3972,8 @@
         "sent_ja": "audio/197_sent_ja.mp3",
         "pv_en": "audio/197_pv_en.mp3",
         "pv_ja": "audio/197_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Can you <span class=\"pv-hit\">turn</span> the music <span class=\"pv-hit\">up</span>? This is my favourite song."
     },
     {
       "id": "198",
@@ -3795,7 +3992,8 @@
         "sent_ja": "audio/198_sent_ja.mp3",
         "pv_en": "audio/198_pv_en.mp3",
         "pv_ja": "audio/198_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Our cat <span class=\"pv-hit\">turned</span> <span class=\"pv-hit\">up</span> after we put posters up all over the neighbourhood."
     },
     {
       "id": "199",
@@ -3814,7 +4012,8 @@
         "sent_ja": "audio/199_sent_ja.mp3",
         "pv_en": "audio/199_pv_en.mp3",
         "pv_ja": "audio/199_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I'm going to <span class=\"pv-hit\">try</span> these jeans <span class=\"pv-hit\">on</span>, but I don't think they will fit."
     },
     {
       "id": "200",
@@ -3833,7 +4032,8 @@
         "sent_ja": "audio/200_sent_ja.mp3",
         "pv_en": "audio/200_pv_en.mp3",
         "pv_ja": "audio/200_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I am going to <span class=\"pv-hit\">try</span> this new brand of detergent <span class=\"pv-hit\">out</span>."
     },
     {
       "id": "201",
@@ -3852,7 +4052,8 @@
         "sent_ja": "audio/201_sent_ja.mp3",
         "pv_en": "audio/201_pv_en.mp3",
         "pv_ja": "audio/201_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "The kids <span class=\"pv-hit\">used</span> all of the toothpaste <span class=\"pv-hit\">up</span> so we need to buy some more."
     },
     {
       "id": "202",
@@ -3871,7 +4072,8 @@
         "sent_ja": "audio/202_sent_ja.mp3",
         "pv_en": "audio/202_pv_en.mp3",
         "pv_ja": "audio/202_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "We have to <span class=\"pv-hit\">wake</span> <span class=\"pv-hit\">up</span> early for work on Monday."
     },
     {
       "id": "203",
@@ -3890,7 +4092,8 @@
         "sent_ja": "audio/203_sent_ja.mp3",
         "pv_en": "audio/203_pv_en.mp3",
         "pv_ja": "audio/203_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "You can <span class=\"pv-hit\">warm</span> your feet <span class=\"pv-hit\">up</span> in front of the fireplace."
     },
     {
       "id": "204",
@@ -3909,7 +4112,8 @@
         "sent_ja": "audio/204_sent_ja.mp3",
         "pv_en": "audio/204_pv_en.mp3",
         "pv_ja": "audio/204_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I always <span class=\"pv-hit\">warm</span> <span class=\"pv-hit\">up</span> by doing sit-ups before I go for a run."
     },
     {
       "id": "205",
@@ -3928,7 +4132,8 @@
         "sent_ja": "audio/205_sent_ja.mp3",
         "pv_en": "audio/205_pv_en.mp3",
         "pv_ja": "audio/205_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Most of my make-up <span class=\"pv-hit\">wore</span> <span class=\"pv-hit\">off</span> before I got to the party."
     },
     {
       "id": "206",
@@ -3947,7 +4152,8 @@
         "sent_ja": "audio/206_sent_ja.mp3",
         "pv_en": "audio/206_pv_en.mp3",
         "pv_ja": "audio/206_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "I <span class=\"pv-hit\">work</span> <span class=\"pv-hit\">out</span> at the gym three times a week."
     },
     {
       "id": "207",
@@ -3966,7 +4172,8 @@
         "sent_ja": "audio/207_sent_ja.mp3",
         "pv_en": "audio/207_pv_en.mp3",
         "pv_ja": "audio/207_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "Our plan <span class=\"pv-hit\">worked</span> <span class=\"pv-hit\">out</span> fine."
     },
     {
       "id": "208",
@@ -3985,7 +4192,8 @@
         "sent_ja": "audio/208_sent_ja.mp3",
         "pv_en": "audio/208_pv_en.mp3",
         "pv_ja": "audio/208_pv_ja.mp3"
-      }
+      },
+      "sent_en_html": "We have to <span class=\"pv-hit\">work</span> <span class=\"pv-hit\">out</span> the total cost before we buy the house."
     }
   ]
 }

@@ -184,6 +184,10 @@
     color: var(--text);
     max-width: 760px;
   }
+  .pv-hit {
+    color: #F87171;
+    font-weight: 900;
+  }
   .pv-box {
     background: rgba(255, 255, 255, 0.04);
     border: 1px solid #2D333B;
@@ -282,9 +286,14 @@
     <div class="toolbar-group">
       <select id="categorySelect" aria-label="選擇情境分類"></select>
       <select id="langModeSelect" aria-label="自動跳卡與發音模式">
-        <option value="front_en" selected>正面自動跳卡（英文例句發音）</option>
-        <option value="back_ja">反面自動跳卡（日文例句發音）</option>
-        <option value="both_sent">雙語例句輪播（英 → 日例句）</option>
+        <option value="front_en" selected>正面自動跳卡（片語，英文例句發音）</option>
+        <option value="back_ja">反面自動跳卡（片語，日文例句發音）</option>
+        <option value="both_sent">雙語片語例句輪播（英 → 日）</option>
+      </select>
+      <select id="rateSelect" aria-label="語速調整">
+        <option value="0.8">語速 0.8x</option>
+        <option value="0.9">語速 0.9x</option>
+        <option value="1.0" selected>語速 1.0x</option>
       </select>
       <button type="button" id="shuffleBtn">🎲 隨機洗牌</button>
     </div>
@@ -360,6 +369,7 @@
 
   const catSelect = document.getElementById("categorySelect");
   const langSelect = document.getElementById("langModeSelect");
+  const rateSelect = document.getElementById("rateSelect");
   const shuffleBtn = document.getElementById("shuffleBtn");
   const favOnlyToggle = document.getElementById("favOnlyToggle");
   const favCountLabel = document.getElementById("favCountLabel");
@@ -413,6 +423,14 @@
   let answerRevealed = true;
   let favSet = new Set();
   let wakeLockSentinel = null;
+  let currentRate = 1.0;
+  try {
+    const savedRate = parseFloat(localStorage.getItem("pv_flashcard_rate_v1") || "1.0");
+    if (savedRate === 0.8 || savedRate === 0.9 || savedRate === 1.0) {
+      currentRate = savedRate;
+      rateSelect.value = savedRate.toFixed(1);
+    }
+  } catch (_) {}
 
   function unlockAudioEngine() {
     if (useWebAudio) {
@@ -586,7 +604,7 @@
     if (cardSide === "front") {
       sideBadge.textContent = "正面 · EN";
       sideBadge.classList.remove("is-back");
-      sentMain.textContent = item.sent_en;
+      sentMain.innerHTML = item.sent_en_html || item.sent_en;
       pvMain.textContent = item.pv_en;
       pvSub.textContent = item.pv_meaning_en;
     } else {
@@ -624,14 +642,22 @@
   function getStepsForMode(item) {
     const mode = langSelect.value;
     if (mode === "front_en") {
-      return [{ key: "sent_en", src: item.audio.sent_en, side: "front", pauseMs: 1100 }];
+      return [
+        { key: "pv_en", src: item.audio.pv_en, side: "front", pauseMs: 450 },
+        { key: "sent_en", src: item.audio.sent_en, side: "front", pauseMs: 1000 }
+      ];
     }
     if (mode === "back_ja") {
-      return [{ key: "sent_ja", src: item.audio.sent_ja, side: "back", pauseMs: 1100 }];
+      return [
+        { key: "pv_ja", src: item.audio.pv_ja, side: "back", pauseMs: 450 },
+        { key: "sent_ja", src: item.audio.sent_ja, side: "back", pauseMs: 1000 }
+      ];
     }
     return [
-      { key: "sent_en", src: item.audio.sent_en, side: "front", pauseMs: 700 },
-      { key: "sent_ja", src: item.audio.sent_ja, side: "back", pauseMs: 1100 }
+      { key: "pv_en", src: item.audio.pv_en, side: "front", pauseMs: 400 },
+      { key: "sent_en", src: item.audio.sent_en, side: "front", pauseMs: 650 },
+      { key: "pv_ja", src: item.audio.pv_ja, side: "back", pauseMs: 400 },
+      { key: "sent_ja", src: item.audio.sent_ja, side: "back", pauseMs: 1000 }
     ];
   }
 
@@ -699,6 +725,7 @@
         sharedPlayer.onended = afterAudio;
         sharedPlayer.onerror = afterAudio;
         sharedPlayer.src = step.src;
+        sharedPlayer.playbackRate = currentRate;
         const p = sharedPlayer.play();
         if (p && typeof p.catch === "function") {
           p.catch(err => {
@@ -717,6 +744,7 @@
           if (myToken !== runToken) return;
           const srcNode = audioCtx.createBufferSource();
           srcNode.buffer = decoded;
+          srcNode.playbackRate.value = currentRate;
           srcNode.connect(audioCtx.destination);
           activeSource = srcNode;
           srcNode.onended = afterAudio;
@@ -790,17 +818,18 @@
         if (myToken !== runToken) return;
         const srcNode = audioCtx.createBufferSource();
         srcNode.buffer = decoded;
+        srcNode.playbackRate.value = currentRate;
         srcNode.connect(audioCtx.destination);
         activeSource = srcNode;
         srcNode.onended = done;
         srcNode.start(0);
       }).catch(() => {
         sharedPlayer.onended = done; sharedPlayer.onerror = done;
-        sharedPlayer.src = src; sharedPlayer.play().catch(done);
+        sharedPlayer.src = src; sharedPlayer.playbackRate = currentRate; sharedPlayer.play().catch(done);
       });
     } else {
       sharedPlayer.onended = done; sharedPlayer.onerror = done;
-      sharedPlayer.src = src; sharedPlayer.play().catch(done);
+      sharedPlayer.src = src; sharedPlayer.playbackRate = currentRate; sharedPlayer.play().catch(done);
     }
   }
 
@@ -871,6 +900,16 @@
     cardSide = defaultSideForMode();
     renderCard();
     if (playState === "playing") playCurrentCardSequence(true);
+  });
+
+  rateSelect.addEventListener("change", () => {
+    const val = parseFloat(rateSelect.value);
+    if (val === 0.8 || val === 0.9 || val === 1.0) {
+      currentRate = val;
+      try { localStorage.setItem("pv_flashcard_rate_v1", val.toFixed(1)); } catch (_) {}
+      if (activeSource) activeSource.playbackRate.value = currentRate;
+      if (sharedPlayer) sharedPlayer.playbackRate = currentRate;
+    }
   });
 
   blindToggle.addEventListener("change", () => {
